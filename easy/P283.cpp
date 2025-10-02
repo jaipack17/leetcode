@@ -10,9 +10,9 @@ void debug(vector<int> vect) {
 }
 
 void moveZeroes(vector<int>& nums) {
-    int n = nums.size();
+    int x = nums.size();
     nums.erase(std::remove(nums.begin(), nums.end(), 0), nums.end());
-    nums.resize(n);
+    nums.resize(x);
 
     debug(nums);
 }
